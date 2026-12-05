@@ -3,7 +3,7 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-04T02:08:39.726Z",
+    "lastChecked": "2026-12-05T09:19:41.554Z",
     "note": "Parsed 58 tender rows from SECI on the last run."
   },
   "records": [
@@ -29,6 +29,16 @@
     },
     {
       "id": "seci-live-2",
+      "title": "SECI000286 SECI-2026-TN000032 --> --> SECI/C&P/IPP/15/0010/26-27 RfS for Supply of Energy from 8",
+      "agency": "SECI",
+      "tech": "BESS",
+      "capacityMW": 800,
+      "stage": "Announced",
+      "date": "10/26-27",
+      "period": "Q3 FY28"
+    },
+    {
+      "id": "seci-live-3",
       "title": "SECI000296 SECI-2026-TN000037 2026_SECI_855673_1 --> --> SECI/C&P/IPP/15/0013/26-27 Supply of En",
       "agency": "SECI",
       "tech": "BESS",
@@ -38,7 +48,7 @@
       "period": "Q3 FY27"
     },
     {
-      "id": "seci-live-3",
+      "id": "seci-live-4",
       "title": "SECI000289 SECI-2026-TN000035 --> --> SECI/C&P/IPP/13/0012/26-27 RfS for Assured Peak Supply of ",
       "agency": "SECI",
       "tech": "FDRE",
@@ -48,7 +58,7 @@
       "period": "Q3 FY28"
     },
     {
-      "id": "seci-live-4",
+      "id": "seci-live-5",
       "title": "SECI000249 SECI-2026-TN000007 --> --> SECI/C&P/IPP/13/0002/26-27 RfS for assured Peak Supply of ",
       "agency": "SECI",
       "tech": "Solar",
@@ -58,23 +68,13 @@
       "period": "Q4 FY27"
     },
     {
-      "id": "seci-live-5",
+      "id": "seci-live-6",
       "title": "SECI000288 SECI-2026-TN000034 --> --> SECI/C&P/IPP/12/0011/26-27 RfS for 1200 MW ISTS-Connected ",
       "agency": "SECI",
       "tech": "Wind",
       "capacityMW": 1200,
       "stage": "Announced",
       "date": "11/26-27",
-      "period": "Q3 FY28"
-    },
-    {
-      "id": "seci-live-6",
-      "title": "SECI000286 SECI-2026-TN000032 --> --> SECI/C&P/IPP/15/0010/26-27 RfS for Supply of Energy from 8",
-      "agency": "SECI",
-      "tech": "BESS",
-      "capacityMW": 800,
-      "stage": "Announced",
-      "date": "10/26-27",
       "period": "Q3 FY28"
     },
     {
