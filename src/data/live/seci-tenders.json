@@ -3,7 +3,7 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-05T09:19:41.554Z",
+    "lastChecked": "2026-12-06T09:00:53.080Z",
     "note": "Parsed 58 tender rows from SECI on the last run."
   },
   "records": [

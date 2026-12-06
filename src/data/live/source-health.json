@@ -2,10 +2,10 @@
   "meta": {
     "status": "live",
     "sourceName": "Source health probes",
-    "lastChecked": "2026-12-05T09:19:41.554Z",
-    "note": "5/7 tracked sources reachable on the last run."
+    "lastChecked": "2026-12-06T09:00:53.080Z",
+    "note": "6/7 tracked sources reachable on the last run."
   },
-  "generatedAt": "2026-12-05T09:19:41.554Z",
+  "generatedAt": "2026-12-06T09:00:53.080Z",
   "probes": [
     {
       "id": "seci-tenders",
@@ -13,9 +13,9 @@
       "url": "https://www.seci.co.in/tenders",
       "status": "live",
       "httpStatus": 200,
-      "latencyMs": 965,
+      "latencyMs": 955,
       "ok": true,
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     },
     {
       "id": "seci-results",
@@ -23,19 +23,19 @@
       "url": "https://www.seci.co.in/tenders/results",
       "status": "live",
       "httpStatus": 200,
-      "latencyMs": 2488,
+      "latencyMs": 2504,
       "ok": true,
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     },
     {
       "id": "cerc-orders",
       "name": "CERC — Recent Orders",
       "url": "https://cercind.gov.in/recent_orders.html",
       "status": "probe_failed",
-      "latencyMs": 1057,
+      "latencyMs": 920,
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     },
     {
       "id": "cerc-rops",
@@ -43,19 +43,19 @@
       "url": "https://cercind.gov.in/recent_rops.html",
       "status": "live",
       "httpStatus": 200,
-      "latencyMs": 3798,
+      "latencyMs": 4262,
       "ok": true,
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     },
     {
       "id": "npp-reports",
       "name": "NPP — Published Reports",
       "url": "https://npp.gov.in/publishedReports",
-      "status": "probe_failed",
-      "latencyMs": 10479,
-      "ok": false,
-      "error": "fetch failed",
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "status": "live",
+      "httpStatus": 200,
+      "latencyMs": 3574,
+      "ok": true,
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     },
     {
       "id": "mnre-almm",
@@ -63,9 +63,9 @@
       "url": "https://mnre.gov.in/en/approved-list-of-models-and-manufacturers-almm/",
       "status": "live",
       "httpStatus": 200,
-      "latencyMs": 3113,
+      "latencyMs": 2901,
       "ok": true,
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     },
     {
       "id": "dcr-portal",
@@ -73,9 +73,9 @@
       "url": "https://solardcrportal.nise.res.in/",
       "status": "live",
       "httpStatus": 200,
-      "latencyMs": 1640,
+      "latencyMs": 1680,
       "ok": true,
-      "checkedAt": "2026-12-05T09:19:41.554Z"
+      "checkedAt": "2026-12-06T09:00:53.080Z"
     }
   ]
 }
