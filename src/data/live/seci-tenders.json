@@ -3,7 +3,7 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-10T15:31:38.158Z",
+    "lastChecked": "2026-12-11T16:39:35.146Z",
     "note": "Parsed 58 tender rows from SECI on the last run."
   },
   "records": [
@@ -29,16 +29,6 @@
     },
     {
       "id": "seci-live-2",
-      "title": "SECI000286 SECI-2026-TN000032 --> --> SECI/C&P/IPP/15/0010/26-27 RfS for Supply of Energy from 8",
-      "agency": "SECI",
-      "tech": "BESS",
-      "capacityMW": 800,
-      "stage": "Announced",
-      "date": "10/26-27",
-      "period": "Q3 FY28"
-    },
-    {
-      "id": "seci-live-3",
       "title": "SECI000296 SECI-2026-TN000037 2026_SECI_855673_1 --> --> SECI/C&P/IPP/15/0013/26-27 Supply of En",
       "agency": "SECI",
       "tech": "BESS",
@@ -46,6 +36,16 @@
       "stage": "Announced",
       "date": "13/26-27",
       "period": "Q3 FY27"
+    },
+    {
+      "id": "seci-live-3",
+      "title": "SECI000286 SECI-2026-TN000032 --> --> SECI/C&P/IPP/15/0010/26-27 RfS for Supply of Energy from 8",
+      "agency": "SECI",
+      "tech": "BESS",
+      "capacityMW": 800,
+      "stage": "Announced",
+      "date": "10/26-27",
+      "period": "Q3 FY28"
     },
     {
       "id": "seci-live-4",
