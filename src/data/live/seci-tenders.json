@@ -3,8 +3,8 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-16T12:36:18.562Z",
-    "note": "Parsed 60 tender rows from SECI on the last run."
+    "lastChecked": "2026-12-17T07:27:05.203Z",
+    "note": "Parsed 59 tender rows from SECI on the last run."
   },
   "records": [
     {
@@ -96,16 +96,6 @@
       "stage": "Announced",
       "date": "11/26-27",
       "period": "Q3 FY28"
-    },
-    {
-      "id": "seci-live-9",
-      "title": "SECI000263 SECI-2026-TN000017 --> --> SECI/C&P/OP/11/0003/26-27 Setting up of grid-connected 45.",
-      "agency": "SECI",
-      "tech": "Wind",
-      "capacityMW": 45.6,
-      "stage": "Announced",
-      "date": "03/26-27",
-      "period": "Q4 FY27"
     },
     {
       "id": "seci-live-0",
