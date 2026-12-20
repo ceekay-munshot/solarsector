@@ -3,8 +3,8 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-19T06:34:14.857Z",
-    "note": "Parsed 59 tender rows from SECI on the last run."
+    "lastChecked": "2026-12-20T06:43:06.481Z",
+    "note": "Parsed 58 tender rows from SECI on the last run."
   },
   "records": [
     {
@@ -86,16 +86,6 @@
       "stage": "Announced",
       "date": "02/26-27",
       "period": "Q4 FY27"
-    },
-    {
-      "id": "seci-live-8",
-      "title": "SECI000288 SECI-2026-TN000034 --> --> SECI/C&P/IPP/12/0011/26-27 RfS for 1200 MW ISTS-Connected ",
-      "agency": "SECI",
-      "tech": "Wind",
-      "capacityMW": 1200,
-      "stage": "Announced",
-      "date": "11/26-27",
-      "period": "Q3 FY28"
     },
     {
       "id": "seci-live-0",
