@@ -3,8 +3,8 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-22T07:40:16.054Z",
-    "note": "Parsed 58 tender rows from SECI on the last run."
+    "lastChecked": "2026-12-23T07:27:34.727Z",
+    "note": "Parsed 57 tender rows from SECI on the last run."
   },
   "records": [
     {
@@ -76,16 +76,6 @@
       "stage": "Announced",
       "date": "12/26-27",
       "period": "Q3 FY28"
-    },
-    {
-      "id": "seci-live-7",
-      "title": "SECI000249 SECI-2026-TN000007 --> --> SECI/C&P/IPP/13/0002/26-27 RfS for assured Peak Supply of ",
-      "agency": "SECI",
-      "tech": "Solar",
-      "capacityMW": 500,
-      "stage": "Announced",
-      "date": "02/26-27",
-      "period": "Q4 FY27"
     },
     {
       "id": "seci-live-0",
