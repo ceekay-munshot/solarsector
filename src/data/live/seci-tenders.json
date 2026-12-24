@@ -3,8 +3,8 @@
     "status": "live",
     "sourceName": "SECI Tenders (live)",
     "sourceUrl": "https://www.seci.co.in/tenders",
-    "lastChecked": "2026-12-23T07:27:34.727Z",
-    "note": "Parsed 57 tender rows from SECI on the last run."
+    "lastChecked": "2026-12-24T07:34:04.897Z",
+    "note": "Parsed 56 tender rows from SECI on the last run."
   },
   "records": [
     {
@@ -65,16 +65,6 @@
       "capacityMW": 800,
       "stage": "Announced",
       "date": "10/26-27",
-      "period": "Q3 FY28"
-    },
-    {
-      "id": "seci-live-6",
-      "title": "SECI000289 SECI-2026-TN000035 --> --> SECI/C&P/IPP/13/0012/26-27 RfS for Assured Peak Supply of ",
-      "agency": "SECI",
-      "tech": "FDRE",
-      "capacityMW": 1200,
-      "stage": "Announced",
-      "date": "12/26-27",
       "period": "Q3 FY28"
     },
     {
